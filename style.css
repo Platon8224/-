@@ -1,0 +1,32 @@
+.container{ max-width: 1000px;margin:0 auto ;}
+.logo{
+    width: 50px;
+    height: 50px;
+}
+.nav__list{
+    display: flex; /* сделать горизонтально */
+    list-style:none; /* убрать точки */
+}
+.hero__img{
+    width: 450px;
+    margin-right: 20px ;
+}
+.container-hero {
+display: flex;
+}
+.nav__aiten{
+margin-right: auto;
+}
+.gallery__item{
+    width:30% ;
+    height: 200px; margin: 15px ;
+}
+.gallery__img{
+    width:100% ;
+    height:100% ;
+}
+.gallery__list{
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+}
